@@ -554,3 +554,19 @@ def grid_dfs(grid, r, c, visited):
 - Self-loops
 - Very large graphs (use iterative DFS to avoid stack overflow)
 - Grid problems: single row, single column, all same values
+
+---
+
+## Interview Insights (From Real Interviews)
+
+- BFS = shortest path in unweighted graphs. DFS = connectivity, paths, cycles
+- Union-Find is faster than BFS/DFS for connected components: O(α(n)) ≈ O(1)
+- Kahn's algorithm for topological sort: track in-degree, process nodes with in-degree 0 first
+- Multi-source BFS: push ALL starting nodes into queue at the start (not just one) — used for "Rotting Oranges" pattern
+- Graph on grid: 4-directional BFS/DFS using `dx, dy = [0,0,1,-1], [1,-1,0,0]`
+
+### Common Mistakes Checklist
+- Forgetting to mark visited BEFORE pushing to queue (leads to infinite loops)
+- Using DFS for "minimum steps" problems (use BFS!)
+- Not handling disconnected graphs (need to visit all nodes, not just from node 0)
+- Dijkstra with negative edge weights (use Bellman-Ford instead)

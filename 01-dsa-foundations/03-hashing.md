@@ -435,3 +435,18 @@ Python's dict/set use open addressing with random probing. Load factor is kept b
 | Compilers | Symbol tables mapping variable names to info |
 | Git | SHA-1 hashes to identify commits and objects |
 | Password storage | Salted hashes (bcrypt, argon2) |
+
+---
+
+## Interview Insights (From Real Interviews)
+
+- When you need O(1) lookup + O(1) ordering → combine HashMap + Doubly Linked List (LRU pattern)
+- `Counter` in Python is your best friend for frequency problems
+- `collections.defaultdict` and `collections.OrderedDict` are interview utilities — know when to reach for each
+- For "first unique" problems: maintain insertion-order with `OrderedDict` and mark as non-unique
+- Python `dict` preserves insertion order (3.7+) — useful in LRU
+
+### Common Mistakes Checklist
+- Using a list for O(1) lookup (use `set` or `dict`)
+- Confusing `defaultdict(list)` with `defaultdict(int)` — declare the right default type
+- Not handling hash collisions in custom implementations

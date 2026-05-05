@@ -416,3 +416,14 @@ Use BOTTOM-UP when:
    If dp[i] only depends on dp[i-1] (and maybe dp[i-2]),
    you don't need the full table.
 ```
+
+---
+
+## Interview Insights (From Real Interviews)
+
+- Start with brute force recursive → memoize → convert to bottom-up → optimize space
+- Draw the DP table for small examples before coding
+- State definition is the hardest part — ask "what info do I need to make each decision?"
+- Common mistake: memoizing before understanding the recurrence
+- Common mistake: wrong base case initialization
+- Time to state upfront: "This is a DP problem because it has optimal substructure and overlapping subproblems"

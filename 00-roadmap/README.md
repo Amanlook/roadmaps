@@ -297,3 +297,73 @@ If you're missing any of these, spend a few days on them before Week 1.
 - Revisit your mistake journal before every real interview.
 
 Good luck.
+
+---
+
+## 24-Week Combined Plan (DSA + System Design)
+
+> Alternative to the 22-week plan above. For those studying DSA and System Design in parallel.
+
+### Phase 1 (Weeks 1-6): DSA Foundations + SD Fundamentals
+- **DSA**: Arrays, strings, hashing, linked lists, stack/queue, binary search, sorting
+- **SD**: Interview framework, estimation, networking basics, API design, caching basics
+- **Target**: 80-100 DSA problems + 6 mini system designs
+
+### Phase 2 (Weeks 7-12): Core DSA + Core SD Building Blocks
+- **DSA**: Trees, heaps, graphs, recursion/backtracking
+- **SD**: Databases, replication, sharding, queues, event-driven basics
+- **Target**: 70-90 DSA problems + 8 medium system designs
+
+### Phase 3 (Weeks 13-18): Advanced DSA + Reliability & Security
+- **DSA**: Dynamic programming, greedy, bit manipulation, advanced graphs, advanced DP
+- **SD**: Reliability, observability, SLOs, DR, security and compliance
+- **Target**: 70-90 DSA problems + 8 advanced system designs
+
+### Phase 4 (Weeks 19-24): Interview Simulation
+- **DSA**: Timed rounds, company-tagged sets, mock interviews
+- **SD**: Full interview-style case studies, timed system design mocks
+- **Target**: 60-80 review problems + 10-12 timed SD mocks
+
+---
+
+## Weekly Execution Template
+
+| Day | Activity |
+|---|---|
+| Day 1 | Learn 1 DSA pattern + solve 3 problems + 30 min SD theory |
+| Day 2 | Solve 3 DSA problems + draw one SD architecture from memory |
+| Day 3 | 2 medium + 1 hard DSA + deep dive one SD component (cache/db/queue) |
+| Day 4 | Mixed DSA revision + one SD mini redesign with tradeoffs |
+| Day 5 | Timed DSA set (90 min) + SD Q&A drill (30 min) |
+| Day 6 | Mock interview (DSA or SD, alternating weekly) |
+| Day 7 | Review mistakes, update notes, rest |
+
+**Daily time**: 2-4 hours depending on pace.
+
+---
+
+## Project Milestones
+
+Build these to solidify understanding:
+
+| Milestone | Project | Skills Practiced |
+|---|---|---|
+| A | Build LRU Cache + Mini Rate Limiter in code | LLD, data structures |
+| B | Build URL Shortener backend with cache + async analytics | HLD, caching, async |
+| C | Build Notification Service with queue + retries + idempotency | Event-driven, reliability |
+| D | Design and document one large system end-to-end | Full system design |
+
+---
+
+## Final Readiness Checklist
+
+Before your interviews, verify:
+
+- [ ] Can solve medium DSA problems in 25-35 minutes consistently
+- [ ] Can identify the correct pattern quickly for most categories
+- [ ] Can design at least 10 common systems with clear tradeoffs
+- [ ] Can explain consistency, scaling, reliability, and security in practical terms
+- [ ] Can handle follow-up interview pressure without losing structure
+- [ ] Can write clean Python code without syntax errors under time pressure
+- [ ] Can draw architecture diagrams from memory for key systems
+- [ ] Can discuss failure modes and recovery for any design

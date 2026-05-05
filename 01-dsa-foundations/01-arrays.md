@@ -449,3 +449,19 @@ def merge(nums1: list[int], m: int, nums2: list[int], n: int) -> None:
 | Time series data | Sequential sensor readings, stock prices |
 | Audio/video buffers | Circular arrays for streaming data |
 | Machine learning | Feature vectors, weight matrices (NumPy arrays) |
+
+---
+
+## Interview Insights (From Real Interviews)
+
+- Always clarify: is the array sorted? Are duplicates allowed? Must we modify in-place?
+- Prefix sum is the go-to for range queries — recognize it fast
+- Sliding window problems often disguise themselves as "find max/min in subarray"
+- `s[l:r]` substring in inner loop has O(n) hidden cost — use indices instead
+- In sliding window: not shrinking window correctly when constraint is violated is the #1 bug
+
+### Common Mistakes Checklist
+- Off-by-one in window boundaries — test with window size 1 and 2 manually
+- Modifying a list while iterating it
+- Forgetting to handle empty input
+- Using `s[l:r]` substring in inner loop — O(n) hidden cost

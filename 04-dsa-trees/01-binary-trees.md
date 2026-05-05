@@ -416,3 +416,15 @@ Where h = height (log n for balanced, n for skewed), w = max width (up to n/2 fo
 | 8 | Binary Tree Max Path Sum (LC 124) | Hard | DFS, track max through each node |
 | 9 | Vertical Order Traversal (LC 987) | Hard | BFS + column tracking |
 | 10 | Binary Tree Cameras (LC 968) | Hard | Greedy DFS on tree |
+
+---
+
+## Interview Insights (From Real Interviews)
+
+- "Global variable" pattern: use `self.result` or nonlocal to track answer across recursive calls
+- Most tree problems are solved by thinking about what each node needs to return to its parent
+- Ask yourself: does this need the return value going UP (post-order) or the passed value going DOWN (pre-order)?
+- DFS on tree: O(n) time, O(h) space where h = height. In worst case (skewed), O(n) space
+- Confusing BST and BT problems — BST has ordering property, BT is general
+- For path sum problems: not resetting state when backtracking
+- LCA: checking only left/right independently instead of considering node as ancestor

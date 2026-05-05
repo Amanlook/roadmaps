@@ -1940,3 +1940,78 @@ Scheduling / interval greed? → Greedy Patterns
 │                       │ O(log n) query  │              │
 └───────────────────────┴─────────────────┴──────────────┘
 ```
+
+---
+
+## Pattern Recognition Quick Reference
+
+> Read this before every practice session. Recognizing the pattern = solving the problem.
+
+| If the problem asks for... | Think... |
+|---|---|
+| Subarray with max/min sum or length | Sliding Window or Kadane |
+| Pair with target sum in sorted array | Two Pointers |
+| Range sum query (static array) | Prefix Sum |
+| Range sum query (with updates) | Fenwick Tree / Segment Tree |
+| Shortest path (unweighted graph) | BFS |
+| Shortest path (weighted, no negatives) | Dijkstra |
+| Shortest path (with negative weights) | Bellman-Ford |
+| Shortest path (weights 0 or 1 only) | 0-1 BFS (deque) |
+| Topological ordering / cycle detection | Kahn's BFS or DFS coloring |
+| Connected components | Union-Find or BFS/DFS |
+| Top K elements | Min-Heap of size K |
+| Median of a stream | Two Heaps (max + min) |
+| Prefix matching / autocomplete | Trie |
+| All combinations / permutations / subsets | Backtracking |
+| Optimal substructure + overlapping subproblems | Dynamic Programming |
+| Locally optimal → globally optimal | Greedy (verify exchangeability) |
+| Unique element in pairs | XOR |
+| Next greater/smaller element | Monotonic Stack |
+| Sliding window max/min | Monotonic Deque |
+| Pattern matching / prefix overlap | KMP / Z-function |
+| Find critical edges in network | Tarjan bridges |
+| Element in sorted/rotated array | Binary Search |
+| "Is there a feasible X?" monotonic check | Binary Search on Answer |
+| LCA in a tree | DFS post-order |
+| n ≈ 40, subset enumeration | Meet-in-the-Middle |
+| n ≤ 20, subset state DP | Bitmask DP |
+| Count numbers in [0, N] with property | Digit DP |
+
+---
+
+## Complexity Cheat Sheet
+
+### Data Structures
+
+| Data Structure | Access | Search | Insert | Delete |
+|---|---|---|---|---|
+| Array | O(1) | O(n) | O(n) | O(n) |
+| Linked List | O(n) | O(n) | O(1) | O(1) |
+| HashMap | — | O(1) avg | O(1) avg | O(1) avg |
+| BST (balanced) | O(log n) | O(log n) | O(log n) | O(log n) |
+| Heap | O(1) peek | O(n) | O(log n) | O(log n) |
+| Stack/Queue | O(n) | O(n) | O(1) | O(1) |
+| Trie | — | O(m) | O(m) | O(m) |
+
+### Algorithms
+
+| Algorithm | Best | Average | Worst | Space |
+|---|---|---|---|---|
+| Quick Sort | O(n log n) | O(n log n) | O(n²) | O(log n) |
+| Merge Sort | O(n log n) | O(n log n) | O(n log n) | O(n) |
+| Binary Search | O(1) | O(log n) | O(log n) | O(1) |
+| BFS/DFS | — | O(V+E) | O(V+E) | O(V) |
+| Dijkstra | — | O((V+E) log V) | O((V+E) log V) | O(V) |
+| Union-Find | — | O(α(n)) ≈ O(1) | O(α(n)) | O(n) |
+| Topological Sort | — | O(V+E) | O(V+E) | O(V) |
+
+### Complexity Decision Guide
+
+| When you need | Use | Complexity |
+|---|---|---|
+| O(1) lookup | HashMap / HashSet | O(1) avg |
+| Ordered + fast access | SortedList / TreeMap | O(log n) |
+| Min/max repeatedly | Heap | O(log n) push/pop |
+| Range queries with updates | Segment Tree / BIT | O(log n) |
+| Frequent prefix sums (static) | Prefix Sum array | O(1) query |
+| Prefix sums with updates | Fenwick Tree | O(log n) |

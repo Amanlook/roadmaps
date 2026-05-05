@@ -442,3 +442,18 @@ def subsets_with_dup(nums: list[int]) -> list[list[int]]:
 | 8 | N-Queens II (LC 52) | Hard | Count solutions, not enumerate |
 | 9 | Word Search II (LC 212) | Hard | Backtracking + Trie |
 | 10 | Expression Add Operators (LC 282) | Hard | String + backtracking + math |
+
+---
+
+## Interview Insights (From Real Interviews)
+
+- Template: `def backtrack(start, path): if done: result.append(path[:]); return; for choice: path.append(choice); backtrack(next, path); path.pop()`
+- Always sort input if you need to skip duplicates
+- Time complexity: O(2^n) for subsets, O(n!) for permutations — state this upfront in interview
+- Backtracking problems are essentially DFS on a decision tree — draw the tree before coding
+
+### Common Mistakes Checklist
+- Not making a copy on append: `result.append(path)` appends reference; use `result.append(path[:])`
+- For permutations: not using a `used` boolean array or set to track in-use elements
+- For duplicates: forgetting to sort input first before skipping `if i > start and nums[i] == nums[i-1]`
+- Over-pruning: cutting branches that are still valid

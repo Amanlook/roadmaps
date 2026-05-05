@@ -563,3 +563,17 @@ print(largest_rectangle_area([2, 4]))                # 4
 | 8 | [Simplify Path](https://leetcode.com/problems/simplify-path/) (LC 71) | Medium | Stack for path components |
 | 9 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) (LC 42) | Hard | Stack or two pointers |
 | 10 | [Maximal Rectangle](https://leetcode.com/problems/maximal-rectangle/) (LC 85) | Hard | Histogram stack per row |
+
+---
+
+## Interview Insights (From Real Interviews)
+
+- Monotonic stack signal: "find next/previous greater/smaller element" or "area of histogram"
+- For bracket problems: push opening brackets, pop on closing — check match
+- Deque (`collections.deque`) in Python supports O(1) append/pop from both ends
+- Min Stack: maintain a separate stack of `(value, current_min)` tuples — O(1) getMin without extra computation
+- Monotonic stack direction: use increasing stack for "next smaller", decreasing for "next greater"
+
+### Common Mistakes Checklist
+- Popping from empty stack — always check before pop
+- Using a stack when a deque is needed (for sliding window max, need both ends)

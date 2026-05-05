@@ -720,3 +720,17 @@ for _ in range(n + 1):  # not range(n)
 | 8 | [Sort List](https://leetcode.com/problems/sort-list/) (LC 148) | Medium | Merge sort on linked list |
 | 9 | [Flatten a Multilevel Doubly Linked List](https://leetcode.com/problems/flatten-a-multilevel-doubly-linked-list/) (LC 430) | Medium | DFS / stack |
 | 10 | [Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) (LC 25) | Hard | Reverse sublists iteratively |
+
+---
+
+## Interview Insights (From Real Interviews)
+
+- Dummy/sentinel node: `dummy = ListNode(0); dummy.next = head` — removes edge case handling for head deletion
+- For "find middle": fast/slow where `while fast and fast.next` gives the left-middle of even-length lists
+- Virtually all linked list problems can be solved by drawing the pointer state before and after on paper first
+- In cycle detection: starting both pointers from `head` but checking `slow == fast` before advancing causes false positive at start
+
+### Common Mistakes Checklist
+- Losing reference to next before cutting pointer
+- Not handling single-node or empty list edge cases
+- For reverse: forgetting to set `head.next = None` — the new tail must point to null

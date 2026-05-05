@@ -656,3 +656,17 @@ print(least_interval(["A","A","A","A","B","B","B","C","C"], 2))  # 10
 | 8 | [Smallest Range Covering Elements from K Lists](https://leetcode.com/problems/smallest-range-covering-elements-from-k-lists/) (LC 632) | Hard | Min-heap tracking max |
 | 9 | [IPO](https://leetcode.com/problems/ipo/) (LC 502) | Hard | Two heaps (greedy) |
 | 10 | [Trapping Rain Water II](https://leetcode.com/problems/trapping-rain-water-ii/) (LC 407) | Hard | Min-heap BFS on 2D grid |
+
+---
+
+## Interview Insights (From Real Interviews)
+
+- Two-heap pattern: maintain `max_heap` (left half) and `min_heap` (right half). Balance so sizes differ by at most 1. Median = top of max_heap or average of both tops
+- For Top K: maintain a min-heap of size K. Push each element; if heap size > K, pop. Result is the heap
+- Python's `heapq` is a min-heap; for max-heap, negate values: `heapq.heappush(h, -val)`
+- Pushing tuples: `(priority, item)` — Python compares tuples lexicographically, so priority must come first
+- For "just top K" problems, `heapq.nlargest(k, arr)` is simpler than manual heap
+
+### Common Mistakes Checklist
+- `heappop` returns the smallest element (not largest)
+- Using heap where you don't need sorted order
